@@ -95,8 +95,8 @@ COMING SOON! No, really! My beautiful wifey got me one for Christmas, but I have
                                     Local IP (eth0): XXXXXXX
                                     Locale: en_US.UTF-8
 
+```                                                            
                                                             
-                                                            ```
 
 -----
 => ..  Up
