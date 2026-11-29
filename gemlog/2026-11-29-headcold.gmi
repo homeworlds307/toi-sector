@@ -1,1 +1,11 @@
-...
+# Headcold 🤧
+
+## 2026-11-29
+
+Yep. My yearly cold/flu/sinus infection has arrived. About a month and a half early this year. It began on Wednesday night, the eve of my favorite holiday, Thanksgiving. LOL. Thanks, universe. Oh, well. It could be worse.
+
+Been getting even more ready for recieving my C64 Ulitmate. Got a shiny new micro-SD card that I'm setting up as my main storage. Laying out the overall directory structure and copying over the files that I already have. I've got all the JiffyDOS files ready, along with C64 OS. Need to gather up the official firmwares and ROM files. I've got a handful of games that I'm going to play, as well the LightQuires text editor for doing my writing. It's going to be so much fun! I'm using VICE and C64 Forever to get use to things at the moment. Testing out files and such.
+
+-----
+=> .  Up
+=> / Home
