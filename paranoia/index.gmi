@@ -16,7 +16,6 @@ Guess what?!? MORE COMING SOON!
 
 ## Writings on the Paranoia RPG ✏️
 => ./p-essay/paranoia-thoughts-001.gmi	Paranoia Thoughts 001
-=> ./p-article/alpha-complex-ficiton-bible.gmi Alpha Complex Fiction Bible
 
 ## My Paranoia RPG Based Fiction 📖
 => ./p-fiction/paranoia-fiction-001.gmi	Paranoia Fiction 001
